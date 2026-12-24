@@ -36,8 +36,9 @@ Modified version of the recipe from [sugarspunrun](https://sugarspunrun.com/lemo
 
 ### Lemon Curd
 
-1. While the crust is baking, combine ***eggs***, ***egg yolks***, ***lemon juice***, ***sugar***, and ***salt*** in a medium-sized saucepan. Stir constantly (do not let the curd boil) until thickened and mixture coats the back of a spoon.
-2. Remove from heat and immediately pour through a fine mesh strainer into a heatproof bowl.
-3. Once crust has finished baking, use a fork to poke holes over the crust, only piercing about halfway into the crust. Pour curd evenly over the surface of the crust and return to 325F (160C) oven and bake for another 10-15 minutes or until topping is set and only slightly jiggly in the center.
-4. Allow to cool to room temperature, then transfer to fridge to cool completely, about 2 hours. Use the overhanging parchment to lift the bars out of the pan and then dust evenly with powdered sugar and cut into squares before serving.
-5. Powdered sugar for dusting
+1. Change the oven setting to one without fan but keep the temp.
+2. While the crust is baking, combine ***eggs***, ***egg yolks***, ***lemon juice***, ***sugar***, and ***salt*** in a medium-sized saucepan. Stir constantly (do not let the curd boil) until thickened and mixture coats the back of a spoon.
+3. Once crust has finished baking, use a fork to poke holes over the crust, only piercing about halfway into the crust. 
+4. Remove the curd from the heat and immediately pour through a fine mesh strainer evenly over the surface of the crust.
+5. Return to the oven and bake for another 10-15 minutes or until topping is set and only slightly jiggly in the center.
+6. Allow to cool to room temperature, then transfer to fridge to cool completely, about 2 hours. Use the overhanging parchment to lift the bars out of the pan and then dust evenly with ***powdered sugar*** and cut into squares before serving.
