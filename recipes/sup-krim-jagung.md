@@ -1,3 +1,7 @@
+---
+permalink: /sup-krim-jagung
+---
+
 # Creamy Corn Soup
 
 ## Intro
