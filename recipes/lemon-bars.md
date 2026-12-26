@@ -1,3 +1,7 @@
+---
+permalink: /lemon-bars
+---
+
 # "Du darfst" Lemon Bars
 
 ## Intro

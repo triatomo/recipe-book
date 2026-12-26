@@ -1,3 +1,7 @@
+---
+permalink: /pizza
+---
+
 # Pizza
 
 ## Intro

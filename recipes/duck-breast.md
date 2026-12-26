@@ -1,3 +1,7 @@
+---
+permalink: /duck-breast
+---
+
 # Crispy Skin Duck Breast with Orange Honey Sauce
 
 ## Intro
